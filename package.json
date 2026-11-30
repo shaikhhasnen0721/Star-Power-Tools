@@ -1,0 +1,12 @@
+{
+  "name": "star-power-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Star Power Tools MERN E-Commerce Platform (backend/ + frontend/)",
+  "scripts": {
+    "postinstall": "npm --prefix backend install",
+    "start": "npm --prefix backend start",
+    "build:customer": "npm --prefix frontend install && npm --prefix frontend run build:customer",
+    "build:admin": "npm --prefix frontend install && npm --prefix frontend run build:admin"
+  }
+}
