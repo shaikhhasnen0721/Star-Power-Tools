@@ -1,0 +1,54 @@
+services:
+  # Backend Express + MongoDB API
+  - type: web
+    name: star-power-tools-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CLIENT_URL
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+
+  # Customer Storefront Static Site
+  - type: web
+    name: star-power-tools-shop
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build:customer
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        sync: false
+
+  # Owner Admin Panel Static Site (Separate URL)
+  - type: web
+    name: star-power-tools-admin
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build:admin
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        sync: false

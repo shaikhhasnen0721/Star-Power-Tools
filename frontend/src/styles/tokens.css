@@ -1,0 +1,80 @@
+/* ==========================================================================
+   STAR POWER TOOLS — DESIGN TOKENS
+   Makita Precision Palette: Graphite Charcoal (#18181b) & Industrial Teal (#0d9488)
+   ========================================================================== */
+
+:root {
+  /* Brand & Structural Palette */
+  --color-black: #18181b;
+  --color-black-deep: #09090b;
+  --color-charcoal: #27272a;
+  --color-steel-900: #27272a;
+  --color-steel-700: #3f3f46;
+  --color-steel-500: #71717a;
+  --color-steel-300: #d4d4d8;
+  --color-steel-200: #e4e4e7;
+  --color-steel-100: #f4f4f5;
+
+  /* Primary Industrial Accent (Deep Teal) */
+  --color-yellow: #0d9488;
+  --color-yellow-hover: #0f766e;
+  --color-yellow-soft: #ccfbf1;
+  --color-yellow-ink: #115e59;
+  --color-accent-bright: #2dd4bf;
+
+  /* Surfaces */
+  --color-bg: #f4f7f7;
+  --color-surface: #ffffff;
+  --color-surface-muted: #e9efef;
+  --color-border: #dce4e4;
+
+  /* Semantic */
+  --color-success: #15803d;
+  --color-success-bg: #dcfce7;
+  --color-warning: #b45309;
+  --color-warning-bg: #fef3c7;
+  --color-danger: #dc2626;
+  --color-danger-bg: #fee2e2;
+  --color-info: #0369a1;
+  --color-info-bg: #e0f2fe;
+
+  /* Typography */
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Spacing Scale (8px base grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.05);
+  --shadow-sm: 0 2px 8px rgba(24, 24, 27, 0.06);
+  --shadow-md: 0 10px 28px rgba(24, 24, 27, 0.1);
+  --shadow-lg: 0 20px 50px rgba(24, 24, 27, 0.18);
+
+  /* Z-index layers */
+  --z-sticky: 200;
+  --z-drawer: 500;
+  --z-modal: 700;
+  --z-toast: 900;
+
+  /* Motion */
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
