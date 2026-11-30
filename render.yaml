@@ -3,6 +3,7 @@ services:
   - type: web
     name: star-power-tools-api
     runtime: node
+    plan: free
     rootDir: backend
     buildCommand: npm install
     startCommand: npm start
@@ -37,6 +38,8 @@ services:
     envVars:
       - key: VITE_API_URL
         sync: false
+      - key: VITE_CUSTOMER_URL
+        sync: false
 
   # Owner Admin Panel Static Site (Separate URL)
   - type: web
@@ -51,4 +54,6 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_URL
+        sync: false
+      - key: VITE_CUSTOMER_URL
         sync: false

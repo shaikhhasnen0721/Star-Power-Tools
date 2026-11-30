@@ -105,7 +105,10 @@ export default function AdminLogin() {
         </form>
 
         <div style={{ marginTop: 18, textAlign: "center" }}>
-          <a href="http://localhost:5173/" style={{ fontSize: 13, color: "var(--color-steel-500)" }}>
+          <a
+            href={import.meta.env.VITE_CUSTOMER_URL || "http://localhost:5173/"}
+            style={{ fontSize: 13, color: "var(--color-steel-500)" }}
+          >
             ← Open Customer Storefront
           </a>
         </div>

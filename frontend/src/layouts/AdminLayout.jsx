@@ -98,7 +98,11 @@ export default function AdminLayout() {
           }}
         >
           <a
-            href={import.meta.env.VITE_APP_MODE === "admin" ? "http://localhost:5173/" : "/"}
+            href={
+              import.meta.env.VITE_APP_MODE === "admin"
+                ? import.meta.env.VITE_CUSTOMER_URL || "http://localhost:5173/"
+                : "/"
+            }
             className="admin-nav-link"
           >
             <ExternalLink size={16} />
