@@ -162,10 +162,10 @@ export const getProducts = async (req, res, next) => {
     }
 
     const sortMap = {
-      newest: { createdAt: -1 },
-      "price-asc": { price: 1, createdAt: -1 },
-      "price-desc": { price: -1, createdAt: -1 },
-      name: { name: 1 },
+      newest: { createdAt: -1, _id: -1 },
+      "price-asc": { price: 1, createdAt: -1, _id: 1 },
+      "price-desc": { price: -1, createdAt: -1, _id: -1 },
+      name: { name: 1, _id: 1 },
     };
     const sortOption = sortMap[sort] || sortMap.newest;
 

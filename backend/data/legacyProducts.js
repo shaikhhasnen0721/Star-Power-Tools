@@ -18,7 +18,7 @@ const products = [
       { key: "Power Input", value: "650 W" },
       { key: "No-Load Speed", value: "0 - 2800 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2025/4/501850941/UV/BW/RN/112281863/hid-eid13-impact-drill-machine-1000x1000.png",
+    image: "/images/catalog/ext-spt-drl-001.jpg",
   },
   {
     id: 2,
@@ -35,7 +35,7 @@ const products = [
       { key: "Power Input", value: "450 W" },
       { key: "No-Load Speed", value: "0 - 3000 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2023/11/361922165/YY/RR/VA/137861131/hid-electric-drill-1000x1000.jpeg",
+    image: "/images/catalog/ext-spt-drl-002.jpg",
   },
   {
     id: 3,
@@ -53,7 +53,7 @@ const products = [
       { key: "Power Input", value: "800 W" },
       { key: "Tool Holder", value: "SDS-Plus" },
     ],
-    image: "https://5.imimg.com/data5/ANDROID/Default/2025/9/543745546/OY/AR/DH/3088282/product-jpeg-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-drl-003.jpg",
   },
   {
     id: 4,
@@ -70,7 +70,7 @@ const products = [
       { key: "Max Bit Size", value: "20 mm" },
       { key: "Impact Energy", value: "3.0 J" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2025/5/508198803/DW/AY/CP/213837458/hid-power-tools-mod-hd2-20-1200w-20mm-rotary-hammer-500x500.jpg",
+    image: "/images/catalog/ext-spt-drl-004.jpg",
   },
   {
     id: 5,
@@ -87,7 +87,7 @@ const products = [
       { key: "Power Input", value: "800 W" },
       { key: "Impact Rate", value: "0 - 4000 BPM" },
     ],
-    image: "https://m.media-amazon.com/images/I/71i3F9kAmtL._SX679_.jpg",
+    image: "/images/catalog/ext-spt-drl-005.jpg",
   },
   {
     id: 6,
@@ -104,7 +104,7 @@ const products = [
       { key: "Chuck Capacity", value: "13 mm" },
       { key: "Speed", value: "1450 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2026/4/599105187/DE/PR/JE/19369086/dong-change-drill-machine-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-drl-006.jpg",
   },
   {
     id: 7,
@@ -155,7 +155,7 @@ const products = [
       { key: "Chuck", value: "10 mm Keyless" },
       { key: "Torque Stages", value: "18 + 1" },
     ],
-    image: "https://m.media-amazon.com/images/I/61IVFdmAoZL._SY879_.jpg",
+    image: "/images/catalog/ext-spt-drl-009.jpg",
   },
   {
     id: 10,
@@ -172,7 +172,7 @@ const products = [
       { key: "Max Drill", value: "26 mm" },
       { key: "Chuck", value: "SDS-Plus" },
     ],
-    image: "https://rukminim2.flixcart.com/image/1280/1280/xif0q/hammer-drill/8/a/q/26-gt-2-26-gtech-original-imahjyj49zzczzfs.jpeg?q=90",
+    image: "/images/catalog/ext-spt-drl-010.jpg",
   },
   {
     id: 11,
@@ -189,7 +189,7 @@ const products = [
       { key: "Chuck Capacity", value: "1.5 - 13 mm" },
       { key: "Weight", value: "1.8 kg" },
     ],
-    image: "/images/Drill-Machine.jpg",
+    image: "/images/catalog/spt_drl_011_1796269606039.jpg",
   },
   {
     id: 12,
@@ -228,7 +228,7 @@ const products = [
       { key: "Power Input", value: "750 W" },
       { key: "Speed", value: "11000 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2024/9/451708087/RJ/TB/QD/19592605/hid-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-grd-101.jpg",
   },
   {
     id: 102,
@@ -280,7 +280,7 @@ const products = [
       { key: "Power Input", value: "1100 W" },
       { key: "Needle Diameter", value: "35 mm" },
     ],
-    image: "/images/die-grinder.jpg",
+    image: "/images/catalog/spt-grd-104.jpg",
   },
   {
     id: 105,
@@ -297,7 +297,7 @@ const products = [
       { key: "Wheel Size", value: "125 mm" },
       { key: "Speed", value: "10500 RPM" },
     ],
-    image: "/images/Grinder-machine.jpg",
+    image: "/images/catalog/spt_grd_105_1796269618025.jpg",
   },
   {
     id: 106,
@@ -314,7 +314,7 @@ const products = [
       { key: "Thread", value: "M14" },
       { key: "Speed", value: "0 - 800 RPM" },
     ],
-    image: "https://5.imimg.com/data5/ANDROID/Default/2021/5/MZ/BQ/WP/33447104/product-jpeg-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-grd-106.jpg",
   },
   {
     id: 107,
@@ -348,7 +348,7 @@ const products = [
       { key: "Wheel Diameter", value: "100 mm" },
       { key: "No-Load Speed", value: "13000 RPM" },
     ],
-    image: "https://m.media-amazon.com/images/I/51C5a5ZPlzL._SX522_.jpg",
+    image: "/images/catalog/ext-spt-grd-108.jpg",
   },
   {
     id: 109,
@@ -365,7 +365,7 @@ const products = [
       { key: "Wheel Size", value: "180 mm (7 inch)" },
       { key: "Speed", value: "8300 RPM" },
     ],
-    image: "https://m.media-amazon.com/images/I/61lCMz2IlXL._SX679_.jpg",
+    image: "/images/catalog/ext-spt-grd-109.jpg",
   },
   {
     id: 110,
@@ -382,7 +382,7 @@ const products = [
       { key: "Collet", value: "6 mm" },
       { key: "Speed", value: "26000 RPM" },
     ],
-    image: "https://m.media-amazon.com/images/I/61Mj49YifDL._SX679_.jpg",
+    image: "/images/catalog/ext-spt-grd-110.jpg",
   },
   {
     id: 111,
@@ -399,7 +399,7 @@ const products = [
       { key: "Power Input", value: "800 W" },
       { key: "Speed", value: "680 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2021/12/IM/VN/EL/5039556/dongcheng-electric-mixer-dqu160-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-grd-111.jpg",
   },
   {
     id: 112,
@@ -416,7 +416,7 @@ const products = [
       { key: "Wheel Size", value: "100 mm" },
       { key: "Speed", value: "11000 RPM" },
     ],
-    image: "https://rukminim2.flixcart.com/image/1280/1280/xif0q/angle-grinder/l/8/w/gt-1-gtech-11000-enriched-2-original-imahjqrf6skq5a4c.jpeg?q=90",
+    image: "/images/catalog/ext-spt-grd-112.jpg",
   },
   {
     id: 113,
@@ -433,7 +433,7 @@ const products = [
       { key: "Wheel Size", value: "100 mm" },
       { key: "Weight", value: "1.9 kg" },
     ],
-    image: "/images/Grinder-machine.jpg",
+    image: "/images/catalog/spt_grd_113_1796269635673.jpg",
   },
   {
     id: 114,
@@ -451,7 +451,7 @@ const products = [
       { key: "Disc Diameter", value: "100 mm" },
       { key: "Speed", value: "11000 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2025/2/486964224/DE/VI/JI/39012078/bosch-gws600-professional-angle-grinder-1000x1000.jpeg",
+    image: "/images/catalog/ext-spt-grd-114.jpg",
   },
 
   // =========================================================
@@ -490,7 +490,7 @@ const products = [
       { key: "Max Cut Depth", value: "41 mm" },
       { key: "Speed", value: "13000 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2023/8/336969104/MD/DK/IX/191166787/5-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-cut-202.jpg",
   },
   {
     id: 203,
@@ -507,7 +507,7 @@ const products = [
       { key: "Disc Size", value: "110 mm" },
       { key: "Speed", value: "12000 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2022/7/KP/JV/DC/38490930/whatsapp-image-2022-07-01-at-5-33-58-pm-2--1000x1000.jpeg",
+    image: "/images/catalog/ext-spt-cut-203.jpg",
   },
   {
     id: 204,
@@ -524,7 +524,7 @@ const products = [
       { key: "Blade Size", value: "125 mm" },
       { key: "Base Plate", value: "Heavy Steel" },
     ],
-    image: "/images/cutter-machine.webp",
+    image: "/images/catalog/spt-cut-204.jpg",
   },
   {
     id: 205,
@@ -541,7 +541,7 @@ const products = [
       { key: "Blade Size", value: "110 mm" },
       { key: "Speed", value: "13000 RPM" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2024/9/450795129/KC/UC/TQ/4375397/dongcheng-dze03-110-4-inch-cm4sa-marble-cutter-machine-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-cut-205.jpg",
   },
   {
     id: 206,
@@ -558,7 +558,7 @@ const products = [
       { key: "Blade Diameter", value: "125 mm" },
       { key: "Max Depth", value: "40 mm" },
     ],
-    image: "/images/cutter-machine.webp",
+    image: "/images/catalog/spt-cut-206.jpg",
   },
   {
     id: 207,
@@ -575,7 +575,7 @@ const products = [
       { key: "Blade Size", value: "110 mm" },
       { key: "Max Cut Depth", value: "34 mm" },
     ],
-    image: "/images/cutter-machine.webp",
+    image: "/images/catalog/spt-cut-207.jpg",
   },
   {
     id: 208,
@@ -592,7 +592,7 @@ const products = [
       { key: "Disc Size", value: "110 mm" },
       { key: "Speed", value: "12500 RPM" },
     ],
-    image: "/images/cutter-machine.webp",
+    image: "/images/catalog/spt-cut-208.jpg",
   },
   {
     id: 209,
@@ -609,7 +609,7 @@ const products = [
       { key: "Power Input", value: "1100 W" },
       { key: "Speed", value: "5600 RPM" },
     ],
-    image: "/images/cutter-machine.webp",
+    image: "/images/catalog/spt-cut-209.jpg",
   },
   {
     id: 210,
@@ -626,7 +626,7 @@ const products = [
       { key: "Blade Size", value: "185 mm" },
       { key: "Bevel Range", value: "0 - 45 deg" },
     ],
-    image: "/images/cutter-machine.webp",
+    image: "/images/catalog/spt-cut-210.jpg",
   },
   {
     id: 211,
@@ -643,7 +643,7 @@ const products = [
       { key: "Groove Depth", value: "Up to 42 mm" },
       { key: "Blades", value: "133 mm Dual/Multi" },
     ],
-    image: "/images/cutter-machine.webp",
+    image: "/images/catalog/spt-cut-211.jpg",
   },
   {
     id: 212,
@@ -660,7 +660,7 @@ const products = [
       { key: "Power Input", value: "1650 W" },
       { key: "Speed", value: "4800 RPM" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cut-212.jpg",
   },
 
   // =========================================================
@@ -699,7 +699,7 @@ const products = [
       { key: "Power Input", value: "2400 W" },
       { key: "Clamp Angle", value: "0 - 45 deg" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2025/4/501851065/KQ/RI/MA/112281863/hid-355a-professional-cutting-tool-1000x1000.png",
+    image: "/images/catalog/ext-spt-cof-302.jpg",
   },
   {
     id: 303,
@@ -716,7 +716,7 @@ const products = [
       { key: "Power Input", value: "2000 W" },
       { key: "Speed", value: "3800 RPM" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-303.jpg",
   },
   {
     id: 304,
@@ -733,7 +733,7 @@ const products = [
       { key: "Wheel Size", value: "355 mm" },
       { key: "Speed", value: "3800 RPM" },
     ],
-    image: "https://5.imimg.com/data5/ANDROID/Default/2022/12/SD/MR/AH/159455181/product-jpeg-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-cof-304.jpg",
   },
   {
     id: 305,
@@ -751,7 +751,7 @@ const products = [
       { key: "Disc Diameter", value: "355 mm" },
       { key: "Speed", value: "4100 RPM" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-305.jpg",
   },
   {
     id: 306,
@@ -768,7 +768,7 @@ const products = [
       { key: "Disc Size", value: "355 mm" },
       { key: "Weight", value: "14.5 kg" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-306.jpg",
   },
   {
     id: 307,
@@ -785,7 +785,7 @@ const products = [
       { key: "Wheel Diameter", value: "355 mm" },
       { key: "Speed", value: "3800 RPM" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-307.jpg",
   },
   {
     id: 308,
@@ -802,7 +802,7 @@ const products = [
       { key: "Wheel Size", value: "355 mm" },
       { key: "Speed", value: "3800 RPM" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt_cof_308_1796269717968.jpg",
   },
   {
     id: 309,
@@ -819,7 +819,7 @@ const products = [
       { key: "Power Input", value: "1600 W" },
       { key: "Speed", value: "5000 RPM" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-309.jpg",
   },
   {
     id: 310,
@@ -836,7 +836,7 @@ const products = [
       { key: "Speed", value: "1450 RPM" },
       { key: "Power Input", value: "2400 W" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-310.jpg",
   },
   {
     id: 311,
@@ -853,7 +853,7 @@ const products = [
       { key: "Wheel Size", value: "355 mm" },
       { key: "Armature", value: "100% Copper" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-311.jpg",
   },
   {
     id: 312,
@@ -870,7 +870,7 @@ const products = [
       { key: "Wheel Size", value: "355 mm" },
       { key: "Max Cut", value: "120 mm Pipe" },
     ],
-    image: "/images/cut-off.webp",
+    image: "/images/catalog/spt-cof-312.jpg",
   },
 
   // =========================================================
@@ -892,7 +892,7 @@ const products = [
       { key: "Air Flow", value: "2.3 m3/min" },
       { key: "Speed", value: "16000 RPM" },
     ],
-    image: "https://m.media-amazon.com/images/I/71y9Pd5bIHL._SX679_.jpg",
+    image: "/images/catalog/ext-spt-blw-401.jpg",
   },
   {
     id: 402,
@@ -909,7 +909,7 @@ const products = [
       { key: "Speed", value: "0 - 13000 RPM" },
       { key: "Mode", value: "Blower & Vacuum" },
     ],
-    image: "https://rukminim2.flixcart.com/image/1280/1280/xif0q/blower/i/j/2/fg-eb-60db-forever-original-imagrf8ajhxadnku.jpeg?q=90",
+    image: "/images/catalog/ext-spt-blw-402.jpg",
   },
   {
     id: 403,
@@ -926,7 +926,7 @@ const products = [
       { key: "Motor", value: "Copper Armature" },
       { key: "Air Flow", value: "2.8 m3/min" },
     ],
-    image: "https://rukminim2.flixcart.com/image/1280/1280/xif0q/blower/4/y/r/gtpro-eb-gt45-1000w-gtech-original-imahngvpajgbvzjn.jpeg?q=90",
+    image: "/images/catalog/ext-spt-blw-403.jpg",
   },
   {
     id: 404,
@@ -943,7 +943,7 @@ const products = [
       { key: "Speed", value: "13000 RPM" },
       { key: "Includes", value: "Nozzle + Dust Bag" },
     ],
-    image: "https://m.media-amazon.com/images/I/51aUG1MMyQL._SX679_.jpg",
+    image: "/images/catalog/ext-spt-blw-404.jpg",
   },
   {
     id: 405,
@@ -961,7 +961,7 @@ const products = [
       { key: "Air Flow", value: "3.5 m3/min" },
       { key: "Weight", value: "1.7 kg" },
     ],
-    image: "/images/blower-machine.jpg",
+    image: "/images/catalog/spt_blw_405_1796269634474.jpg",
   },
   {
     id: 406,
@@ -978,7 +978,7 @@ const products = [
       { key: "Speed", value: "8300 - 16300 RPM" },
       { key: "Air Volume", value: "1.6 - 3.2 m3/min" },
     ],
-    image: "/images/blower-machine.jpg",
+    image: "/images/catalog/spt_blw_406_1796269645933.jpg",
   },
   {
     id: 407,
@@ -1012,7 +1012,7 @@ const products = [
       { key: "Speed", value: "16000 RPM" },
       { key: "Cord Length", value: "2.5 m" },
     ],
-    image: "/images/blower-machine.jpg",
+    image: "/images/catalog/spt-blw-408.jpg",
   },
   {
     id: 409,
@@ -1029,7 +1029,7 @@ const products = [
       { key: "Air Flow", value: "4.5 m3/min" },
       { key: "Speed", value: "16000 RPM" },
     ],
-    image: "/images/blower-machine.jpg",
+    image: "/images/catalog/spt-blw-409.jpg",
   },
   {
     id: 410,
@@ -1046,7 +1046,7 @@ const products = [
       { key: "Air Speed", value: "Up to 210 km/h" },
       { key: "Weight", value: "1.5 kg" },
     ],
-    image: "/images/blower-machine.jpg",
+    image: "/images/catalog/spt-blw-410.jpg",
   },
   {
     id: 411,
@@ -1063,7 +1063,7 @@ const products = [
       { key: "Air Flow", value: "2.5 m3/min" },
       { key: "Speed", value: "14500 RPM" },
     ],
-    image: "/images/blower-machine.jpg",
+    image: "/images/catalog/spt-blw-411.jpg",
   },
   {
     id: 412,
@@ -1080,7 +1080,7 @@ const products = [
       { key: "Speed", value: "13000 RPM" },
       { key: "Weight", value: "1.2 kg" },
     ],
-    image: "/images/blower-machine.jpg",
+    image: "/images/catalog/spt-blw-412.jpg",
   },
 
   // =========================================================
@@ -1102,7 +1102,7 @@ const products = [
       { key: "Power Input", value: "1050 W" },
       { key: "Impact Energy", value: "10 J" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2024/6/425917615/RX/HG/TK/13507350/whatsapp-image-2024-06-10-at-2-35-27-pm-1-1000x1000.jpeg",
+    image: "/images/catalog/ext-spt-brk-501.jpg",
   },
   {
     id: 502,
@@ -1120,7 +1120,7 @@ const products = [
       { key: "Power Input", value: "1800 W" },
       { key: "Chuck", value: "30 mm Hex" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2023/9/342868261/UC/RZ/TD/193290234/hid-65-demolition-hammer-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-brk-502.jpg",
   },
   {
     id: 503,
@@ -1154,7 +1154,7 @@ const products = [
       { key: "Impact Rate", value: "2900 BPM" },
       { key: "Chuck", value: "17 mm Hex" },
     ],
-    image: "https://rukminim2.flixcart.com/image/1280/1280/xif0q/power-drill/y/r/o/30-demolation-breaker-machine-1050watt-wall-slotting-ground-original-imahgxy9frejkpy7.jpeg?q=90",
+    image: "/images/catalog/ext-spt-brk-504.jpg",
   },
   {
     id: 505,
@@ -1171,7 +1171,7 @@ const products = [
       { key: "Weight", value: "11 kg" },
       { key: "Impact Rate", value: "1890 BPM" },
     ],
-    image: "/images/breaker-machine.jpg",
+    image: "/images/catalog/spt_brk_505_1796269637430.jpg",
   },
   {
     id: 506,
@@ -1188,7 +1188,7 @@ const products = [
       { key: "Model", value: "DZG02-15" },
       { key: "Impact Energy", value: "16.8 J" },
     ],
-    image: "https://5.imimg.com/data5/SELLER/Default/2021/12/BI/JS/AR/5039556/dongcheng-percussion-hammer-dzg02-15-1000x1000.jpg",
+    image: "/images/catalog/ext-spt-brk-506.jpg",
   },
   {
     id: 507,
@@ -1205,7 +1205,7 @@ const products = [
       { key: "Weight Class", value: "5 kg" },
       { key: "Chuck", value: "17 mm Hex" },
     ],
-    image: "/images/breaker-machine.jpg",
+    image: "/images/catalog/spt_brk_507_1796269656750.jpg",
   },
   {
     id: 508,
@@ -1222,7 +1222,7 @@ const products = [
       { key: "Tool Holder", value: "SDS-Max" },
       { key: "Weight Class", value: "11 kg" },
     ],
-    image: "/images/breaker-machine.jpg",
+    image: "/images/catalog/spt-brk-508.jpg",
   },
   {
     id: 509,
@@ -1239,7 +1239,7 @@ const products = [
       { key: "Impact Energy", value: "7.8 J" },
       { key: "Tool Holder", value: "17 mm Hex / SDS-Max" },
     ],
-    image: "/images/breaker-machine.jpg",
+    image: "/images/catalog/spt-brk-509.jpg",
   },
   {
     id: 510,
@@ -1256,7 +1256,7 @@ const products = [
       { key: "Impact Energy", value: "16.8 J" },
       { key: "Weight", value: "10.1 kg" },
     ],
-    image: "/images/breaker-machine.jpg",
+    image: "/images/catalog/spt-brk-510.jpg",
   },
   {
     id: 511,
@@ -1273,7 +1273,7 @@ const products = [
       { key: "Weight", value: "5.2 kg" },
       { key: "Chuck", value: "17 mm Hex" },
     ],
-    image: "/images/breaker-machine.jpg",
+    image: "/images/catalog/spt-brk-511.jpg",
   },
   {
     id: 512,
@@ -1290,7 +1290,7 @@ const products = [
       { key: "Chuck", value: "30 mm Hex" },
       { key: "Impact Energy", value: "45 J" },
     ],
-    image: "/images/breaker-machine.jpg",
+    image: "/images/catalog/spt-brk-512.jpg",
   },
 
   // =========================================================
@@ -1329,7 +1329,7 @@ const products = [
       { key: "Max Speed", value: "13800 RPM" },
       { key: "Cutting", value: "Wet & Dry" },
     ],
-    image: "/images/diamond-disc.jpg",
+    image: "/images/catalog/spt_bld_602_1796269639298.jpg",
   },
   {
     id: 603,
@@ -1346,7 +1346,7 @@ const products = [
       { key: "Thickness", value: "1.4 mm" },
       { key: "Application", value: "Granite & Quartz" },
     ],
-    image: "/images/diamond-disc.jpg",
+    image: "/images/catalog/spt-bld-603.jpg",
   },
   {
     id: 604,
@@ -1381,7 +1381,7 @@ const products = [
       { key: "Thickness", value: "3.0 mm" },
       { key: "Pack Size", value: "5 Wheels" },
     ],
-    image: "/images/cutting-blades.jpg",
+    image: "/images/catalog/spt-bld-605.jpg",
   },
   {
     id: 606,
@@ -1398,7 +1398,7 @@ const products = [
       { key: "Bore", value: "25.4 mm" },
       { key: "Max RPM", value: "4300 RPM" },
     ],
-    image: "/images/cutting-blades.jpg",
+    image: "/images/catalog/spt-bld-606.jpg",
   },
   {
     id: 607,
@@ -1415,7 +1415,7 @@ const products = [
       { key: "Pack Size", value: "25 Discs" },
       { key: "Material", value: "SS / Mild Steel" },
     ],
-    image: "/images/cutting-blades.jpg",
+    image: "/images/catalog/spt-bld-607.jpg",
   },
   {
     id: 608,
@@ -1432,7 +1432,7 @@ const products = [
       { key: "Teeth", value: "40T Carbide" },
       { key: "Bore", value: "20 mm" },
     ],
-    image: "/images/cutting-blades.jpg",
+    image: "/images/catalog/spt-bld-608.jpg",
   },
   {
     id: 609,
@@ -1449,7 +1449,7 @@ const products = [
       { key: "Teeth", value: "60T TCT" },
       { key: "Max Speed", value: "7000 RPM" },
     ],
-    image: "/images/cutting-blades.jpg",
+    image: "/images/catalog/spt-bld-609.jpg",
   },
   {
     id: 610,
@@ -1466,7 +1466,7 @@ const products = [
       { key: "Teeth", value: "100T TCG" },
       { key: "Bore", value: "25.4 / 30 mm" },
     ],
-    image: "/images/cutting-blades.jpg",
+    image: "/images/catalog/spt-bld-610.jpg",
   },
   {
     id: 611,
@@ -1483,7 +1483,7 @@ const products = [
       { key: "Pack Size", value: "10 Wheels" },
       { key: "Use", value: "Weld & Metal Grinding" },
     ],
-    image: "/images/cutting-blades.jpg",
+    image: "/images/catalog/spt-bld-611.jpg",
   },
   {
     id: 612,
@@ -1500,7 +1500,7 @@ const products = [
       { key: "Arbor", value: "16 mm" },
       { key: "Backing", value: "Fiberglass" },
     ],
-    image: "/images/diamond-disc.jpg",
+    image: "/images/catalog/spt-bld-612.jpg",
   },
 
   // =========================================================
@@ -1539,7 +1539,7 @@ const products = [
       { key: "Locking", value: "Auto-Lock Keyless" },
       { key: "Thread", value: "1/2-20 UNF" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt_acc_702_1796269638531.jpg",
   },
   {
     id: 703,
@@ -1556,7 +1556,7 @@ const products = [
       { key: "Shank", value: "SDS-Plus" },
       { key: "Tip", value: "Tungsten Carbide" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt_acc_703_1796269654275.jpg",
   },
   {
     id: 704,
@@ -1574,7 +1574,7 @@ const products = [
       { key: "Range", value: "1.5 mm - 6.5 mm" },
       { key: "Standard", value: "DIN 338 HSS-G" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-704.jpg",
   },
   {
     id: 705,
@@ -1591,7 +1591,7 @@ const products = [
       { key: "Length", value: "280 mm" },
       { key: "Contents", value: "1 Point + 1 Flat Chisel" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-705.jpg",
   },
   {
     id: 706,
@@ -1608,7 +1608,7 @@ const products = [
       { key: "Length", value: "410 mm" },
       { key: "Fits", value: "PH65A / 16kg Breakers" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-706.jpg",
   },
   {
     id: 707,
@@ -1624,7 +1624,7 @@ const products = [
       { key: "Quantity", value: "5 Pairs (10 pcs)" },
       { key: "Compatibility", value: "Grinders, Drills, Cutters" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-707.jpg",
   },
   {
     id: 708,
@@ -1640,7 +1640,7 @@ const products = [
       { key: "Thread", value: "M10 (4 inch Grinders)" },
       { key: "Includes", value: "2 Nuts + 1 Spanner" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-708.jpg",
   },
   {
     id: 709,
@@ -1657,7 +1657,7 @@ const products = [
       { key: "Steel Grade", value: "S2 Hardened" },
       { key: "Drive", value: "1/4 inch Hex" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-709.jpg",
   },
   {
     id: 710,
@@ -1673,7 +1673,7 @@ const products = [
       { key: "Diameters", value: "19, 22, 29, 38, 51, 64 mm" },
       { key: "Material", value: "Bi-Metal HSS" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-710.jpg",
   },
   {
     id: 711,
@@ -1689,7 +1689,7 @@ const products = [
       { key: "Protection", value: "Impact & Dust" },
       { key: "Combo", value: "1 Goggle + 1 Glove Pair" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-711.jpg",
   },
   {
     id: 712,
@@ -1706,7 +1706,7 @@ const products = [
       { key: "Thread", value: "M14" },
       { key: "Mount", value: "Hook & Loop" },
     ],
-    image: "/images/tool-accessories.jpg",
+    image: "/images/catalog/spt-acc-712.jpg",
   },
 ];
 

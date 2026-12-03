@@ -123,6 +123,32 @@ export const seedDefaults = async () => {
 
     await Product.insertMany(docs);
     console.log(`Seeded ${docs.length} initial products.`);
+  } else if (legacyProducts.length > 0) {
+    // Ensure seeded /images/ placeholder photos stay synced to unique catalog images without overwriting /uploads/
+    const existing = await Product.find(
+      { sku: { $in: legacyProducts.map((p) => p.sku) } },
+      { _id: 1, sku: 1, image: 1 }
+    ).lean();
+    const bySku = new Map(existing.map((doc) => [doc.sku, doc]));
+    const ops = [];
+    for (const item of legacyProducts) {
+      const current = bySku.get(item.sku);
+      if (!current) continue;
+      const curImg = current.image || "";
+      const isCustomUpload = curImg.startsWith("/uploads/");
+      if (!isCustomUpload && curImg !== item.image) {
+        ops.push({
+          updateOne: {
+            filter: { _id: current._id },
+            update: { $set: { image: item.image, images: item.image ? [item.image] : [] } },
+          },
+        });
+      }
+    }
+    if (ops.length > 0) {
+      await Product.bulkWrite(ops);
+      console.log(`Synced ${ops.length} unique catalog product images.`);
+    }
   }
 
   // Bootstrap initial Shop Owner account if none exist and env vars are configured
